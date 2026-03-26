@@ -1,0 +1,3 @@
+- [x] Update customer provider to sort customers by totalExpenditure descending in load()
+- [x] Update customer provider to sort customers by totalExpenditure descending in search()
+- [x] Mark TODOs complete after edits
